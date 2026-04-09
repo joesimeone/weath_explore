@@ -373,7 +373,7 @@ nrel_ptt_totals <-
 ## =======================================================================
 
 prism_rds_names <- c(
-  'pa_cbsaseasonal_prism_2007_2019.rds',
+  'pa_cbsa_seasonal_prism_2007_2019.rds',
   'pa_cbsa_monthly_prism_2007_2019.rds'
 )
 nrel_counts_names <- c('nrel_totals.rds', 'nrel_ptts.rds')
